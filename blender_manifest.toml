@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "lens_sim_stmap"
+version = "1.0.0"
+name = "Lens Sim ST Map Exporter"
+tagline = "Export 32-bit float OpenEXR Distort & Undistort ST Maps directly from Lens Sim cameras for DaVinci Resolve / Fusion & Nuke"
+maintainer = "Andrew DiLeo"
+website = "https://github.com/andrewdileo/lens-sim-stmap"
+type = "add-on"
+
+blender_version_min = "4.5.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["Camera", "Render", "Import-Export"]
+
+[permissions]
+files = "Write 32-bit float OpenEXR ST map files to disk"
